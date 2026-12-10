@@ -12,6 +12,7 @@ import Chamy from "../assets/images/chamytwins.jpg";
 import Clinique from "../assets/images/clinique.JPG";
 import Frontline from "../assets/images/frontline.jpg";
 import CuttingEdge from "../assets/images/cuttingedge.jpg";
+import TheHouse from "../assets/images/thehouse.jpg";
 
 export const navLinks = [
   { id: "home", label: "Home" },
@@ -57,9 +58,17 @@ export const skillGroups = [
 
 export const projects = [
   {
+    title: "The House North Campus",
+    description:
+      "Website for a church community in Bandung, presenting its Sunday services, location, and contact details, with a light/dark theme and quick WhatsApp access.",
+    image: TheHouse,
+    tech: ["HTML", "CSS", "JavaScript"],
+    url: "https://www.thehousenorthcampus.com/",
+  },
+  {
     title: "Frontline Worship",
     description:
-      "Official website for the worship ministry of IFGF Bandung, with a live recording countdown, ticketing, album and song pages, and a bilingual English/Indonesian experience.",
+      "Official website for the worship ministry of IFGF Bandung, featuring the live album City of Worship, song and play-along pages, streaming links, and a bilingual English/Indonesian experience.",
     image: Frontline,
     tech: ["JavaScript", "React", "CSS"],
     url: "https://frontlineworship.co.id/",

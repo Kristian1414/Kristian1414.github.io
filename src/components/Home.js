@@ -251,12 +251,12 @@ const Projects = () => (
         Featured <span className="text-gradient">projects</span>
       </SectionHeading>
 
-      <div className="mt-14 grid gap-6 md:grid-cols-2 lg:gap-8">
+      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, i) => (
           <Reveal
             key={project.title}
             as="article"
-            delay={(i % 2) * 0.1}
+            delay={(i % 3) * 0.1}
             className="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-[0_24px_50px_-20px_rgba(37,99,235,0.35)]"
           >
             <div className="overflow-hidden border-b border-slate-200 bg-slate-100">
@@ -267,9 +267,9 @@ const Projects = () => (
                 className="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
             </div>
-            <div className="flex flex-1 flex-col p-6">
-              <h3 className="text-xl font-bold text-slate-900">{project.title}</h3>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600 sm:text-base">
+            <div className="flex flex-1 flex-col p-5">
+              <h3 className="text-lg font-bold text-slate-900">{project.title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
                 {project.description}
               </p>
               <ul
