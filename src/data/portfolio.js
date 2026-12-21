@@ -13,6 +13,7 @@ import Clinique from "../assets/images/clinique.JPG";
 import Frontline from "../assets/images/frontline.jpg";
 import CuttingEdge from "../assets/images/cuttingedge.jpg";
 import TheHouse from "../assets/images/thehouse.jpg";
+import Vitasari from "../assets/images/vitasari.jpg";
 
 export const navLinks = [
   { id: "home", label: "Home" },
@@ -57,6 +58,14 @@ export const skillGroups = [
 ];
 
 export const projects = [
+  {
+    title: "Vitasari Bakery",
+    description:
+      "Website for a Bandung bakery established in 1991, with a full product menu and prices, pages for its 8 branches, and a shopping cart that sends orders straight to WhatsApp.",
+    image: Vitasari,
+    tech: ["JavaScript", "React", "CSS", "Framer Motion"],
+    url: "https://vitasari.id/",
+  },
   {
     title: "The House North Campus",
     description:
