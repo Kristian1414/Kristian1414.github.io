@@ -95,7 +95,7 @@ export const projects = [
     description:
       "Bringing ChamyTwins' vision to life with an engaging digital experience, born from a passion for chameleons.",
     image: Chamy,
-    tech: ["JavaScript", "React", "Bootstrap"],
+    tech: ["JavaScript", "React", "CSS"],
     url: "https://chamytwins.github.io/ChamyTwins-Website/",
   },
   {
